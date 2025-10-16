@@ -1,0 +1,37 @@
+// 
+// ratioDataGridViewTextBoxColumn
+// 
+this.ratioDataGridViewTextBoxColumn.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+this.ratioDataGridViewTextBoxColumn.DataPropertyName = "Ratio";
+this.ratioDataGridViewTextBoxColumn.HeaderText = "pHValue(mV)";
+this.ratioDataGridViewTextBoxColumn.MinimumWidth = 75;
+this.ratioDataGridViewTextBoxColumn.Name = "ratioDataGridViewTextBoxColumn";
+this.ratioDataGridViewTextBoxColumn.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Programmatic;
+// 
+// rateDataGridViewTextBoxColumn
+// 
+this.rateDataGridViewTextBoxColumn.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+this.rateDataGridViewTextBoxColumn.DataPropertyName = "Rate";
+this.rateDataGridViewTextBoxColumn.HeaderText = "Rate(mL/min)";
+this.rateDataGridViewTextBoxColumn.MinimumWidth = 80;
+this.rateDataGridViewTextBoxColumn.Name = "rateDataGridViewTextBoxColumn";
+this.rateDataGridViewTextBoxColumn.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+// 
+// isRunningDataGridViewCheckBoxColumn
+// 
+this.isRunningDataGridViewCheckBoxColumn.DataPropertyName = "IsRunning";
+this.isRunningDataGridViewCheckBoxColumn.HeaderText = "IsRunning";
+this.isRunningDataGridViewCheckBoxColumn.MinimumWidth = 65;
+this.isRunningDataGridViewCheckBoxColumn.Name = "isRunningDataGridViewCheckBoxColumn";
+this.isRunningDataGridViewCheckBoxColumn.ReadOnly = true;
+this.isRunningDataGridViewCheckBoxColumn.Width = 65;
+// 
+// mSecondsDelayedDataGridViewTextBoxColumn
+// 
+this.mSecondsDelayedDataGridViewTextBoxColumn.DataPropertyName = "MSecondsDelayed";
+this.mSecondsDelayedDataGridViewTextBoxColumn.HeaderText = "Delayed(ms)";
+this.mSecondsDelayedDataGridViewTextBoxColumn.MinimumWidth = 70;
+this.mSecondsDelayedDataGridViewTextBoxColumn.Name = "mSecondsDelayedDataGridViewTextBoxColumn";
+this.mSecondsDelayedDataGridViewTextBoxColumn.ReadOnly = true;
+this.mSecondsDelayedDataGridViewTextBoxColumn.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
+this.mSecondsDelayedDataGridViewTextBoxColumn.Width = 70;
